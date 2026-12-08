@@ -1,0 +1,208 @@
+
+/* general page */
+body {
+    font-family: "Gill Sans", "Gill Sans MT", Calibri, sans-serif;
+    background-color: white;
+    color: #263849;
+    margin: 0;
+}
+
+/* navigation bar */
+.navbar {
+    background-color: white;
+    border-bottom: 3px solid #174f78;
+    padding: 12px 0;
+}
+
+.navbar-brand {
+    margin-right: 25px;
+}
+
+.nav-link {
+    color: #263849;
+    font-size: 15px;
+    margin-left: 8px;
+}
+
+.nav-link:hover {
+    color: #1686b5;
+}
+
+/* logo */
+.logo {
+    width: 220px;
+    height: 65px;
+    object-fit: contain;
+}
+
+/* welcome section */
+.welcome-section {
+    text-align: center;
+    padding-top: 45px;
+}
+
+.school-name {
+    color: #174f78;
+    font-weight: bold;
+    font-size: 21px;
+}
+
+.welcome-section h1 {
+    color: #075b91;
+    font-size: 38px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.welcome-text {
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+/* main school photo */
+.main-photo {
+    width: 100%;
+    max-width: 750px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+/* about section */
+.about-section {
+    text-align: center;
+    max-width: 800px;
+    padding-top: 35px;
+    padding-bottom: 35px;
+}
+
+.about-section h2 {
+    color: #075b91;
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.about-section p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* programs and campuses */
+.programs-section,
+.campuses-section {
+    text-align: center;
+    padding-top: 25px;
+    padding-bottom: 35px;
+}
+
+.programs-section h2,
+.campuses-section h2 {
+    color: #075b91;
+    font-size: 34px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+/* program cards */
+.program-card {
+    background-color: white;
+    border: 1px solid #dce8ef;
+    border-radius: 10px;
+    padding: 10px;
+    height: 100%;
+}
+
+.program-card h5 {
+    color: #174f78;
+    font-size: 18px;
+    margin-top: 12px;
+}
+
+.program-card p {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+/* campus cards */
+.campus-card {
+    background-color: white;
+    border: 1px solid #dce8ef;
+    border-radius: 10px;
+    padding: 10px;
+    height: 100%;
+}
+
+.campus-card h5 {
+    color: #174f78;
+    font-size: 18px;
+    margin-top: 12px;
+}
+
+/* section description */
+.section-description {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* program and campus photos */
+.photo-placeholder {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* footer */
+footer {
+    background-color: #eaf5fa;
+    border-top: 3px solid #17628e;
+    padding: 35px 0;
+    margin-top: 30px;
+}
+
+footer h5 {
+    color: #075b91;
+    font-weight: bold;
+}
+
+footer p {
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+footer a {
+    color: #075b91;
+}
+
+/* footer logo */
+.footer-logo {
+    width: 180px;
+    height: 60px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+/* smaller screens */
+@media screen and (max-width: 768px) {
+
+    .welcome-section h1 {
+        font-size: 29px;
+    }
+
+    .main-photo {
+        height: 200px;
+    }
+
+    .photo-placeholder {
+        height: 180px;
+    }
+
+    .logo {
+        width: 180px;
+        height: 55px;
+    }
+
+}
